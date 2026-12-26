@@ -3,30 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What a site engineer actually needs from a material order app</title>
-<meta name="description" content="What a site engineer actually needs from a material order app: what is coming today, what is short, and who promised it.">
-<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:44rem;margin:3rem auto;padding:0 1.25rem;line-height:1.65;color:#1a1a1a}h1{line-height:1.25;margin-bottom:.5rem}h2{margin-top:2rem;font-size:1.15rem}a{color:#0b5}footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #e5e5e5;font-size:.9rem;color:#555}</style>
+<title>Three questions a site engineer asks before 8 am</title>
+<meta name="description" content="Three questions a site engineer asks before the crew arrives, and why most ordering apps cannot answer them.">
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:42rem;margin:3rem auto;padding:0 1.25rem;line-height:1.7;color:#161616}h1{line-height:1.25;margin-bottom:.5rem}h2{margin-top:2rem;font-size:1.1rem}a{color:#0a6}footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #e6e6e6;font-size:.9rem;color:#555}</style>
 </head>
 <body>
-<h1>What a site engineer actually needs from a material order app</h1>
-<p>Ask three site engineers what they want from an ordering app and you will get three different answers, none of which mention dashboards. The things they actually chase are smaller and more concrete: what is coming today, what is short, and who promised it.</p>
-<p>That is the whole job. A construction site does not need analytics. It needs to know, before the crew arrives, whether the cement is on the truck.</p>
-<p><strong>What is coming today, and what time</strong></p>
-<p>The single most-asked question on a site is "kya aa raha hai aaj" - what is arriving today. Any system that cannot answer that in one screen has already failed the person using it at 7 am with a crew standing around.</p>
-<p>The answer needs three things: the item, the quantity, and a time window that someone has actually committed to. "Tomorrow" is not a time window.</p>
-<p><strong>What is short against the order</strong></p>
-<p>Partial delivery is normal, not an exception. An order for 200 bags arrives as 120 and 80, sometimes from two different vehicles on two different days. The engineer needs the balance, per line, not a status that says "partially delivered".</p>
-<p>If the app shows only a status, the engineer keeps a notebook. Once the notebook exists, the app is decorative.</p>
-<p><strong>Who promised it</strong></p>
-<p>Every outstanding line needs a name and a number behind it - the supplier's dispatcher, not a generic support line. When something is late, the first useful action is a call to the person who said it would arrive.</p>
-<p><strong>What it will cost, before it is ordered</strong></p>
-<p>Rate changes are the second most common argument on a site. If the app cannot show the rate that was agreed when the order was placed, separate from today's rate, the argument goes to the accounts department and stays there for a week.</p>
-<p><strong>A record that survives the month</strong></p>
-<p>At the end of the month someone reconciles deliveries against invoices against what was actually consumed. If that reconciliation means opening a WhatsApp group and scrolling, it takes a day. If the app keeps challans and invoices against order lines, it takes an hour.</p>
-<p><strong>What this means for the software</strong></p>
-<p>None of these are analytics features. They are all "show me the state of one order, accurately, right now". The hard part is not the interface; it is keeping the state correct when the same message arrives twice, when a challan is cancelled, and when the supplier's invoice number has a typo.</p>
-<p>That is unglamorous work, and it is the difference between an app the site engineer opens every morning and one that gets abandoned in a fortnight.</p>
-<p><a href="https://ateli.co.in">Ateli</a> builds this for construction material orders: chat with the supplier, a priced quote, dispatch tracking against the order lines, and a tax invoice at the end.</p>
+<h1>Three questions a site engineer asks before 8 am</h1>
+<p>Before the crew reaches the site, someone has already made three phone calls. Not about progress, not about the drawing revision. About material: what is landing today, what is short, and who is bringing it.</p>
+<p>Software that cannot answer those three questions in under a minute is not in the loop, however many dashboards it ships with.</p>
+<h2>Question one: what is landing today, and when?</h2>
+<p>Not a delivery date. A window, with a name attached. "Wednesday" tells the engineer nothing at 7:30 in the morning with twelve people standing around. "Eleven to one, Ramesh, 98200xxxxx" tells him whether to start the slab or move the crew to the other block.</p>
+<p>The trap is a status field that says scheduled. Scheduled by whom, for when, and what happens when it slips? If the answer lives in a WhatsApp group, the app has already lost.</p>
+<h2>Question two: what is short against what was ordered?</h2>
+<p>Part loads are the norm in this trade, not a failure. Two hundred bags ordered, a hundred and twenty arrive, the rest comes on Thursday from a different vehicle. The engineer needs the balance per line item, in units, not a badge that reads "partially delivered".</p>
+<p>This is the point where most tools stop being useful and the notebook starts. Once a notebook exists, the app is only a place to look things up, never the place the work happens.</p>
+<h2>Question three: who committed to it?</h2>
+<p>Every open line should carry the person who promised it, ideally with a number. When the truck is late, the useful action is a call, and a call needs a name. A generic support number is a way of not answering.</p>
+<h2>The part nobody demos</h2>
+<p>Holding this state correctly is dull work: the same supplier message arriving twice, a challan cancelled after the vehicle left, a rate that changed between quote and dispatch, an invoice number typed with a typo. Get any of those wrong and the engineer stops trusting the screen, and once trust goes the app is dead.</p>
+<p>None of this is analytics. It is one order, described accurately, right now, for the person who has to act on it.</p>
+<p><a href="https://ateli.co.in">Ateli</a> is built around those three questions: supplier chat, a priced quote, dispatch tracked against order lines, and a tax invoice at the end.</p>
 <footer>Notes on construction material ordering.</footer>
 </body>
 </html>
