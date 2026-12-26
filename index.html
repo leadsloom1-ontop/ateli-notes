@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a site engineer actually needs from a material order app</title>
+<meta name="description" content="What a site engineer actually needs from a material order app: what is coming today, what is short, and who promised it.">
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:44rem;margin:3rem auto;padding:0 1.25rem;line-height:1.65;color:#1a1a1a}h1{line-height:1.25;margin-bottom:.5rem}h2{margin-top:2rem;font-size:1.15rem}a{color:#0b5}footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #e5e5e5;font-size:.9rem;color:#555}</style>
+</head>
+<body>
+<h1>What a site engineer actually needs from a material order app</h1>
+<p>Ask three site engineers what they want from an ordering app and you will get three different answers, none of which mention dashboards. The things they actually chase are smaller and more concrete: what is coming today, what is short, and who promised it.</p>
+<p>That is the whole job. A construction site does not need analytics. It needs to know, before the crew arrives, whether the cement is on the truck.</p>
+<p><strong>What is coming today, and what time</strong></p>
+<p>The single most-asked question on a site is "kya aa raha hai aaj" - what is arriving today. Any system that cannot answer that in one screen has already failed the person using it at 7 am with a crew standing around.</p>
+<p>The answer needs three things: the item, the quantity, and a time window that someone has actually committed to. "Tomorrow" is not a time window.</p>
+<p><strong>What is short against the order</strong></p>
+<p>Partial delivery is normal, not an exception. An order for 200 bags arrives as 120 and 80, sometimes from two different vehicles on two different days. The engineer needs the balance, per line, not a status that says "partially delivered".</p>
+<p>If the app shows only a status, the engineer keeps a notebook. Once the notebook exists, the app is decorative.</p>
+<p><strong>Who promised it</strong></p>
+<p>Every outstanding line needs a name and a number behind it - the supplier's dispatcher, not a generic support line. When something is late, the first useful action is a call to the person who said it would arrive.</p>
+<p><strong>What it will cost, before it is ordered</strong></p>
+<p>Rate changes are the second most common argument on a site. If the app cannot show the rate that was agreed when the order was placed, separate from today's rate, the argument goes to the accounts department and stays there for a week.</p>
+<p><strong>A record that survives the month</strong></p>
+<p>At the end of the month someone reconciles deliveries against invoices against what was actually consumed. If that reconciliation means opening a WhatsApp group and scrolling, it takes a day. If the app keeps challans and invoices against order lines, it takes an hour.</p>
+<p><strong>What this means for the software</strong></p>
+<p>None of these are analytics features. They are all "show me the state of one order, accurately, right now". The hard part is not the interface; it is keeping the state correct when the same message arrives twice, when a challan is cancelled, and when the supplier's invoice number has a typo.</p>
+<p>That is unglamorous work, and it is the difference between an app the site engineer opens every morning and one that gets abandoned in a fortnight.</p>
+<p><a href="https://ateli.co.in">Ateli</a> builds this for construction material orders: chat with the supplier, a priced quote, dispatch tracking against the order lines, and a tax invoice at the end.</p>
+<footer>Notes on construction material ordering.</footer>
+</body>
+</html>
